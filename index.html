@@ -1,0 +1,554 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#070b1a">
+  <meta name="description"
+    content="Santhosh K — Accessibility Auditor specialising in WCAG 2.1/2.2, Section 508, VPAT/ACR reporting and assistive technology testing.">
+  <title>Santhosh K | Portfolio | Accessibility Auditor</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <a class="skip-link skip-2" href="#experience">Skip to experience</a>
+  <a class="skip-link skip-3" href="#contact">Skip to contact</a>
+  <div class="visually-hidden" id="srGuide" role="note">Screen reader guide. This page has a navigation bar, one main landmark, six sections each with a level 2 heading (About, Skills, Experience, Projects, Certifications and education, Contact), and a footer. On desktop, use H for headings, D or the landmarks list for regions, B for buttons and F for form fields. On iPhone and iPad with VoiceOver, set the rotor to Headings or Landmarks and swipe up or down. On Android with TalkBack, use the Headings reading control and swipe up or down. Experience roles are expandable buttons and the most recent role is open by default. Text size, contrast, motion and spacing can be changed with the Accessibility settings button, the last button in the navigation.</div>
+  <div id="progress" aria-hidden="true"></div>
+
+  <header>
+    <nav id="nav" class="navbar navbar-expand-xl fixed-top" aria-label="Primary">
+      <div class="container">
+        <a class="navbar-brand" href="#home"><span class="brand-logo"><img src="assets/logo/favicon.svg" alt="" width="40" height="40"></span><span class="brand-text"><span class="brand-name">Santhosh K</span><span class="brand-tag">Accessibility &middot; Audit</span></span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+          aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul role="list" class="navbar-nav ms-auto align-items-xl-center gap-xl-1">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#credentials">Certification</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item ms-xl-2">
+              <button id="themeToggle" type="button" class="icon-btn" aria-pressed="false" aria-label="Dark mode"><i
+                  class="bi bi-moon-stars" aria-hidden="true"></i></button>
+            </li>
+            <li class="nav-item">
+              <button id="a11yOpen" type="button" class="icon-btn" data-bs-toggle="offcanvas"
+                data-bs-target="#a11yPanel" aria-controls="a11yPanel" aria-label="Accessibility settings"><i
+                  class="bi bi-universal-access-circle" aria-hidden="true"></i></button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- HERO -->
+    <section id="home" class="hero d-flex align-items-center" aria-labelledby="heroTitle">
+      <canvas class="hero-particles" aria-hidden="true"></canvas>
+      <div class="blob b1" aria-hidden="true"></div>
+      <div class="blob b2" aria-hidden="true"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <p class="eyebrow"><i class="bi bi-patch-check-fill" aria-hidden="true"></i> DHS Trusted Tester certified
+            </p>
+            <h1 id="heroTitle" class="display-3 fw-bold">Hi, I'm <span class="grad">Santhosh K</span></h1>
+            <p class="h3 role-line">Accessibility Auditor · Manual &amp; Automated Testing</p>
+            <p class="lead my-4">I partner with product and engineering teams to deliver truly inclusive web applications, enterprise platforms, and digital products—combining real-world assistive technology testing with <strong>WCAG 2.1/2.2 (A/AA)</strong>, <strong>Section 508</strong>, and <strong>ADA</strong> compliance.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="#experience" class="btn btn-accent btn-lg">View experience</a>
+              <a href="#contact" class="btn btn-outline-light btn-lg">Get in touch</a>
+              <a href="assets/download/Santhosh%20K_Accessibility%20Tester%20(1).pdf" class="btn btn-link hero-resume-link btn-lg" download><i
+                  class="bi bi-download" aria-hidden="true"></i> Resume (PDF)</a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+
+            <figure class="profile-photo"><img src="assets/images/portrait.jpg" width="700" height="700"
+                alt="Portrait of Santhosh K: a bearded man with dark, swept-back hair, wearing a white shirt and brown blazer against a blue-grey background.">
+            </figure>
+            <div class="glass-card">
+              <h2 class="visually-hidden">Quick facts</h2>
+              <dl class="row text-center g-3 mb-0 facts">
+                <div class="col-6">
+                  <div class="stat">
+                    <dt>Years of experience</dt><dd>2.5+</dd>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="stat">
+                    <dt>Key projects</dt><dd>10+</dd>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="stat">
+                    <dt>Testing tools</dt><dd>10+</dd>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="stat">
+                    <dt>Certifications</dt><dd>2</dd>
+                  </div>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-section" aria-labelledby="aboutTitle">
+      <div class="container">
+        <h2 id="aboutTitle" class="section-title text-center">About me</h2>
+        <div class="row g-5 align-items-center">
+          <div class="col-md-10 col-lg-8 mx-auto reveal">
+            <p class="text-muted-x"><i class="bi bi-geo-alt" aria-hidden="true"></i> Based remotely in India</p>
+            <p>I audit digital products so that people who rely on screen readers, keyboards and magnification can use
+              them as easily as anyone else. Over two and a half years on US federal and enterprise platforms, I have
+              learned to turn WCAG and Section 508 requirements into precise, reproducible defects that developers can
+              fix the first time.</p>
+            <p class="mb-0">I'm looking for a long-term Accessibility Test Engineer role in a team that treats
+              accessibility as part of delivery, not a final check. I bring strong root-cause analysis, disciplined
+              reporting and a collaborative approach to remediation, and I want to keep growing with the product and the
+              people building it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-section alt" aria-labelledby="skillsTitle">
+      <div class="container">
+        <h2 id="skillsTitle" class="section-title text-center">Skills &amp; toolkit</h2>
+        <div class="row justify-content-center mb-4">
+          <div class="col-md-6">
+            <label for="skillSearch" class="visually-hidden">Search skills</label>
+            <div class="input-group">
+              <span class="input-group-text" aria-hidden="true"><i class="bi bi-search"></i></span>
+              <input type="search" id="skillSearch" class="form-control" placeholder="Search skills" autocomplete="off" aria-describedby="skillHint">
+            </div>
+            <p id="skillHint" class="small text-muted-x mt-2 mb-0">Try NVDA, WCAG, JIRA or axe.</p>
+            <p id="skillStatus" class="visually-hidden" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="row g-4" id="skillGrid">
+          <div class="col-md-6 sk-5 skill-group reveal">
+            <article class="card h-100">
+              <div class="card-body">
+                <div class="skill-head">
+                  <span class="skill-icon" aria-hidden="true"><i class="bi bi-shield-check"></i></span>
+                  <h3 class="h5 mb-0">Accessibility standards</h3>
+                  <span class="skill-count">5 items</span>
+                </div>
+                <ul role="list" class="chips"><li>WCAG 2.2 (A/AA)</li><li>Section 508</li><li>ADA compliance</li><li>WAI-ARIA</li><li>Conformance</li></ul>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 sk-7 col-md-12 skill-group reveal">
+            <article class="card h-100 skill-feature">
+              <div class="card-body">
+                <div class="skill-head">
+                  <span class="skill-icon" aria-hidden="true"><i class="bi bi-tools"></i></span>
+                  <h3 class="h5 mb-0">Testing tools</h3>
+                  <span class="skill-count">8 items</span>
+                </div>
+                <ul role="list" class="chips"><li>axe</li><li>ARC Toolkit</li><li>Lighthouse</li><li>Accessibility Insights</li><li>WAVE</li><li>NerdeFocus</li><li>ANDI</li><li>Stylus</li></ul>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 sk-4 skill-group reveal">
+            <article class="card h-100">
+              <div class="card-body">
+                <div class="skill-head">
+                  <span class="skill-icon" aria-hidden="true"><i class="bi bi-ear"></i></span>
+                  <h3 class="h5 mb-0">Assistive technologies</h3>
+                  <span class="skill-count">7 items</span>
+                </div>
+                <ul role="list" class="chips"><li>NVDA</li><li>JAWS</li><li>VoiceOver</li><li>Screen magnifier</li><li>Color Contrast Analyzer</li><li>Resize</li><li>Text spacing</li></ul>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 sk-4 skill-group reveal">
+            <article class="card h-100">
+              <div class="card-body">
+                <div class="skill-head">
+                  <span class="skill-icon" aria-hidden="true"><i class="bi bi-keyboard"></i></span>
+                  <h3 class="h5 mb-0">Testing &amp; techniques</h3>
+                  <span class="skill-count">8 items</span>
+                </div>
+                <ul role="list" class="chips"><li>Manual &amp; automated</li><li>Web audits</li><li>Keyboard accessibility</li><li>Screen reader</li><li>Cross-browser</li><li>Focus management</li><li>Semantic HTML validation</li><li>DOM inspection</li></ul>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 sk-4 skill-group reveal">
+            <article class="card h-100">
+              <div class="card-body">
+                <div class="skill-head">
+                  <span class="skill-icon" aria-hidden="true"><i class="bi bi-diagram-3"></i></span>
+                  <h3 class="h5 mb-0">QA methodologies</h3>
+                  <span class="skill-count">9 items</span>
+                </div>
+                <ul role="list" class="chips"><li>STLC</li><li>Test case execution</li><li>Smoke</li><li>Ad hoc</li><li>Regression</li><li>Test scenario creation</li><li>Integration</li><li>Defect retesting</li><li>CI/CD pipeline</li></ul>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 sk-12 col-md-12 skill-group reveal">
+            <article class="card h-100">
+              <div class="card-body">
+                <div class="skill-head">
+                  <span class="skill-icon" aria-hidden="true"><i class="bi bi-code-slash"></i></span>
+                  <h3 class="h5 mb-0">Technical &amp; documentation</h3>
+                  <span class="skill-count">9 items</span>
+                </div>
+                <ul role="list" class="chips"><li>HTML</li><li>CSS</li><li>ARIA validation</li><li>Java</li><li>A11y audit documentation</li><li>ACR using VPAT</li><li>Defect reporting</li><li>Assessment reports</li><li>JIRA</li></ul>
+              </div>
+            </article>
+          </div>
+        </div>
+        <p id="noSkills" class="text-center mt-4 d-none">No matching skills found.</p>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="py-section" aria-labelledby="expTitle" tabindex="-1">
+      <div class="container">
+        <h2 id="expTitle" class="section-title text-center">Professional experience</h2>
+        <ol role="list" class="timeline list-unstyled">
+          <li class="reveal">
+            <div class="card">
+              <h3 class="exp-heading m-0"><button class="exp-head" type="button" data-bs-toggle="collapse" data-bs-target="#exp1"
+                aria-expanded="true" aria-controls="exp1">
+                <span><strong>Accessibility Auditor</strong><br><span class="text-muted-x">Tykhe Software Pvt Ltd ·
+                    Remote</span></span>
+                <span class="date-badge">Jan 2026 – Present</span>
+                <i class="bi bi-chevron-down chev" aria-hidden="true"></i>
+              </button></h3>
+              <div id="exp1" class="collapse show">
+                <div class="card-body pt-0">
+                  <ul role="list">
+                    <li>Audit US Federal web platforms and Salesforce Lightning Web Components (LWC) for WCAG 2.1 and
+                      Section 508 compliance through manual and automated testing.</li>
+                    <li>Run cross-browser, screen reader, keyboard navigation and screen magnification tests across
+                      assistive technologies.</li>
+                    <li>Validate focus order and visibility, meaningful sequence, colour contrast, resize and reflow,
+                      and accessible names, roles and states.</li>
+                    <li>Log defects with clear descriptions, affected elements, screenshots and WCAG success criteria in
+                      internal bug-tracking tools.</li>
+                    <li>Prepare Accessibility Conformance Reports (ACRs) using VPAT for client deliverables.</li>
+                    <li>Work with US test leads and developers to validate findings and keep reporting accurate.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="reveal">
+            <div class="card">
+              <h3 class="exp-heading m-0"><button class="exp-head" type="button" data-bs-toggle="collapse" data-bs-target="#exp2"
+                aria-expanded="false" aria-controls="exp2">
+                <span><strong>Accessibility Test Engineer</strong><br><span class="text-muted-x">Continual Engine Pvt
+                    Ltd (Contract) · Remote</span></span>
+                <span class="date-badge">Feb 2025 – Nov 2025</span>
+                <i class="bi bi-chevron-down chev" aria-hidden="true"></i>
+              </button></h3>
+              <div id="exp2" class="collapse">
+                <div class="card-body pt-0">
+                  <ul role="list">
+                    <li>Led accessibility testing and remediation across web and digital content platforms for WCAG
+                      2.1/2.2 and Section 508 compliance on US projects.</li>
+                    <li>Performed manual testing with NVDA and JAWS, validating semantic structure, labelling and
+                      keyboard operability.</li>
+                    <li>Identified violations in keyboard navigation, screen reader compatibility, colour contrast,
+                      semantics and ARIA.</li>
+                    <li>Documented defects with WCAG criteria and remediation guidance in JIRA.</li>
+                    <li>Used axe, WAVE, ARC Toolkit, Lighthouse, ANDI and Stylus to find compliance gaps.</li>
+                    <li>Delivered remediation support across PPT, Cypress, Connexus and ELM platforms, collaborating
+                      with Pearson stakeholders in Agile workflows.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="reveal">
+            <div class="card">
+              <h3 class="exp-heading m-0"><button class="exp-head" type="button" data-bs-toggle="collapse" data-bs-target="#exp3"
+                aria-expanded="false" aria-controls="exp3">
+                <span><strong>Junior Software Tester</strong><br><span class="text-muted-x">Codoid Innovations Pvt Ltd
+                    (Contract) · Chennai</span></span>
+                <span class="date-badge">Aug 2024 – Jan 2025</span>
+                <i class="bi bi-chevron-down chev" aria-hidden="true"></i>
+              </button></h3>
+              <div id="exp3" class="collapse">
+                <div class="card-body pt-0">
+                  <ul role="list">
+                    <li>Contributed to accessibility testing of the McGraw Hill eBook platform, supporting remediation
+                      through structured defect reporting.</li>
+                    <li>Manually tested headings, links, forms, tables, images, keyboard navigation and screen reader
+                      compatibility against WCAG 2.1 A/AA.</li>
+                    <li>Reported defects in the ABR tool with reproduction steps, impacted success criteria and
+                      recommendations, referencing similar issues for consistency.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-section alt" aria-labelledby="projTitle">
+      <div class="container">
+        <h2 id="projTitle" class="section-title text-center">Key projects</h2>
+        <div class="text-center mb-4" role="group" aria-label="Filter projects" id="filters">
+          <button type="button" class="chip-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="chip-btn" data-filter="federal" aria-pressed="false">US Federal</button>
+          <button type="button" class="chip-btn" data-filter="education" aria-pressed="false">Education</button>
+          <button type="button" class="chip-btn" data-filter="remediation" aria-pressed="false">Remediation</button>
+        </div>
+        <p id="projStatus" class="visually-hidden" role="status" aria-live="polite"></p>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 project" data-cat="federal">
+            <article class="card h-100 hover-lift">
+              <div class="card-body">
+                <div class="proj-icon"><i class="bi bi-bank2" aria-hidden="true"></i></div>
+                <h3 class="h5">US Federal Web Accessibility Audit</h3>
+                <p>Conducted end-to-end manual and automated accessibility audits across U.S. federal web applications and Salesforce Lightning Web Components (LWC) against WCAG 2.1 Level A/AA and Section 508 standards.</p>
+                <p class="mb-0 text-muted-x">Evaluated keyboard operability, focus management, meaningful sequence, color contrast, reflow, and ARIA semantics across assistive technologies, partnering with U.S. test leads and developers to deliver client-ready ACR/VPAT conformance reports.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 project" data-cat="education">
+            <article class="card h-100 hover-lift">
+              <div class="card-body">
+                <div class="proj-icon"><i class="bi bi-mortarboard" aria-hidden="true"></i></div>
+                <h3 class="h5">Pearson Digital Learning Platforms</h3>
+                <p>Led manual and tool-assisted accessibility testing across Pearson&#39;s eBook, ePub, PowerPoint, and web-based learning platforms to achieve WCAG 2.1/2.2 Level A/AA and Section 508 conformance.</p>
+                <p class="mb-0 text-muted-x">Validated NVDA and JAWS screen reader behavior, semantic structure, labeling, and keyboard navigation&#8212;collaborating directly with U.S. client stakeholders in Agile sprints to prioritize defects and embed accessibility into ongoing releases.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 project" data-cat="remediation">
+            <article class="card h-100 hover-lift">
+              <div class="card-body">
+                <div class="proj-icon"><i class="bi bi-wrench-adjustable" aria-hidden="true"></i></div>
+                <h3 class="h5">Digital Content Remediation</h3>
+                <p>Delivered hands-on accessibility remediation and regression validation across PowerPoint, Cypress, Connexus, and ELM platforms to resolve complex WCAG violations and usability barriers.</p>
+                <p class="mb-0 text-muted-x">Performed root-cause analysis using axe, WAVE, ARC Toolkit, Lighthouse, ANDI, and Stylus, guiding developers and content teams with actionable ARIA and structural fixes that strengthened overall conformance.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 project" data-cat="education">
+            <article class="card h-100 hover-lift">
+              <div class="card-body">
+                <div class="proj-icon"><i class="bi bi-book" aria-hidden="true"></i></div>
+                <h3 class="h5">McGraw Hill eBook Platform</h3>
+                <p>Executed thorough manual accessibility audits across McGraw Hill eBook content&#8212;validating headings, links, forms, data tables, images, reading order, and interactive controls against WCAG 2.1 Level A/AA.</p>
+                <p class="mb-0 text-muted-x">Authored structured defect reports in JIRA and the ABR tool with clear reproduction steps, mapped WCAG success criteria, and practical remediation guidance to accelerate engineering turnaround.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 project project-upcoming" data-cat="upcoming">
+            <article class="card h-100 text-center">
+              <div class="card-body d-flex flex-column align-items-center justify-content-center py-5">
+                <div class="proj-icon mb-3"><i class="bi bi-hourglass-split" aria-hidden="true"></i></div>
+                <h3 class="proj-loading-title mb-2">Loading...</h3>
+                <p class="mb-0 text-muted-x">yet to update !!!</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREDENTIALS -->
+    <section id="credentials" class="py-section" aria-labelledby="credTitle">
+      <div class="container">
+        <h2 id="credTitle" class="section-title text-center">Certifications &amp; education</h2>
+        <div class="row g-4">
+          <div class="col-md-4 reveal">
+            <article class="card h-100 text-center hover-lift">
+              <div class="card-body">
+                <div class="proj-icon mx-auto"><i class="bi bi-shield-lock" aria-hidden="true"></i></div>
+                <h3 class="h6">DHS Trusted Tester</h3>
+                <p class="mb-0 text-muted-x">U.S. Department of Homeland Security</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4 reveal">
+            <article class="card h-100 text-center hover-lift">
+              <div class="card-body">
+                <div class="proj-icon mx-auto"><i class="bi bi-cloud-check" aria-hidden="true"></i></div>
+                <h3 class="h6">Salesforce Platform Foundation Certified</h3>
+                <p class="mb-0 text-muted-x">Salesforce</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4 reveal">
+            <article class="card h-100 text-center hover-lift">
+              <div class="card-body">
+                <div class="proj-icon mx-auto"><i class="bi bi-journal-bookmark" aria-hidden="true"></i></div>
+                <h3 class="h6">B.E. Mechanical Engineering</h3>
+                <p class="mb-0 text-muted-x">Gojan School of Business and Technology · GPA 8.25</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-section alt" aria-labelledby="contactTitle" tabindex="-1">
+      <div class="container">
+        <h2 id="contactTitle" class="section-title text-center">Let's work together</h2>
+        <div class="row g-5 justify-content-center">
+          <div class="col-lg-5">
+            <ul role="list" class="list-unstyled contact-list">
+              <li><a class="contact-tile ct-mail" href="mailto:santhosh.kumardev1201@gmail.com">
+                <span class="contact-icon" aria-hidden="true"><i class="bi bi-envelope-at-fill"></i></span>
+                <span class="contact-text"><span class="contact-label">Email</span><span class="contact-value">santhosh.kumardev1201@gmail.com</span></span>
+                <i class="bi bi-arrow-up-right contact-arrow" aria-hidden="true"></i>
+              </a></li>
+              <li><a class="contact-tile ct-phone" href="tel:+919344281859">
+                <span class="contact-icon" aria-hidden="true"><i class="bi bi-telephone-fill"></i></span>
+                <span class="contact-text"><span class="contact-label">Phone</span><span class="contact-value">+91 93442 81859</span></span>
+                <i class="bi bi-arrow-up-right contact-arrow" aria-hidden="true"></i>
+              </a></li>
+              <li><a class="contact-tile ct-wa" href="https://wa.me/919344281859" target="_blank" rel="noopener">
+                <span class="contact-icon" aria-hidden="true"><i class="bi bi-whatsapp"></i></span>
+                <span class="contact-text"><span class="contact-label">WhatsApp</span><span class="contact-value">Chat with me</span></span>
+                <i class="bi bi-arrow-up-right contact-arrow" aria-hidden="true"></i> <span class="visually-hidden">(opens in a new tab)</span>
+              </a></li>
+              <li><a class="contact-tile ct-in" href="https://www.linkedin.com/in/santhosh-accessibility-tester2296/" target="_blank" rel="noopener">
+                <span class="contact-icon" aria-hidden="true"><i class="bi bi-linkedin"></i></span>
+                <span class="contact-text"><span class="contact-label">LinkedIn</span><span class="contact-value">Connect on LinkedIn</span></span>
+                <i class="bi bi-arrow-up-right contact-arrow" aria-hidden="true"></i> <span class="visually-hidden">(opens in a new tab)</span>
+              </a></li>
+            </ul>
+          </div>
+          <div class="col-lg-6">
+            <form id="contactForm" novalidate>
+              <div class="mb-3"><label for="name" class="form-label">Name <span class="req-tag">(required)</span></label><input type="text" class="form-control"
+                  id="name" autocomplete="name" required aria-describedby="nameErr">
+                <div id="nameErr" class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="mb-3"><label for="email" class="form-label">Email <span class="req-tag">(required)</span></label><input type="email"
+                  class="form-control" id="email" autocomplete="email" required aria-describedby="emailErr">
+                <div id="emailErr" class="invalid-feedback">Please enter a valid email address, such as name@example.com.</div>
+              </div>
+              <div class="mb-3"><label for="message" class="form-label">Message <span class="req-tag">(required)</span></label><textarea class="form-control" id="message" rows="4" placeholder="Tell me about the role, project, or accessibility goal you have in mind — I’d love to connect!" required aria-describedby="msgErr"></textarea>
+                <div id="msgErr" class="invalid-feedback">Please write a message.</div>
+              </div>
+              <button class="btn btn-accent w-100" type="submit">Send message</button>
+              <div id="formStatus" role="status" aria-live="polite" class="mt-3"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <p class="footer-brand mb-1">Santhosh K</p>
+          <p class="footer-tagline">Accessibility &middot; Audit &middot; Compliance</p>
+          <p class="footer-about">Accessibility auditor helping teams ship digital products that everyone can use.</p>
+        </div>
+        <nav class="col-lg-3 col-md-6" aria-label="Footer quick links">
+          <h2 class="footer-title">Quick Links</h2>
+          <ul role="list" class="footer-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <nav class="col-lg-3 col-md-6" aria-label="Footer explore links">
+          <h2 class="footer-title">Explore</h2>
+          <ul role="list" class="footer-list">
+            <li><a href="#skills">Skills &amp; Toolkit</a></li>
+            <li><a href="#projects">Key Projects</a></li>
+            <li><a href="#credentials">Certification</a></li>
+            <li><a href="assets/download/Santhosh%20K_Accessibility%20Tester%20(1).pdf" download>Download Resume</a></li>
+          </ul>
+        </nav>
+        <div class="col-lg-3 col-md-6">
+          <h2 class="footer-title">Get in Touch</h2>
+          <ul role="list" class="footer-list footer-contact">
+            <li><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:+919344281859">+91 93442 81859</a></li>
+            <li><i class="bi bi-whatsapp" aria-hidden="true"></i><a href="https://wa.me/919344281859" target="_blank" rel="noopener">Chat on WhatsApp <span class="visually-hidden">(opens in a new tab)</span></a></li>
+            <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:santhosh.kumardev1201@gmail.com">santhosh.kumardev1201@gmail.com</a></li>
+            <li><i class="bi bi-linkedin" aria-hidden="true"></i><a href="https://www.linkedin.com/in/santhosh-accessibility-tester2296/" target="_blank" rel="noopener">LinkedIn <span class="visually-hidden">(opens in a new tab)</span></a></li>
+            <li><i class="bi bi-globe2" aria-hidden="true"></i><span>Remote &middot; Working with US teams</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="mb-1">&copy; <span id="year">2026</span> <strong>Santhosh K</strong>. All rights reserved.</p>
+      <p class="mb-0 footer-quote">Accessibility isn’t about website/app, it’s about how the world is designed for everyone.</p>
+    </div>
+  </footer>
+
+  <!-- Accessibility settings panel -->
+  <aside class="offcanvas offcanvas-end" tabindex="-1" id="a11yPanel" aria-labelledby="a11yTitle">
+    <div class="offcanvas-header">
+      <h2 class="offcanvas-title h5" id="a11yTitle">Accessibility settings</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close settings"></button>
+    </div>
+    <div class="offcanvas-body">
+      <p class="small text-muted-x">Personalise this page. Text size goes up to 400% and the layout reflows into a
+        single column, so no horizontal scrolling is needed. Your choices are saved on this device.</p>
+      <div class="mb-4">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-1"><label for="fontRange"
+            class="form-label fw-semibold mb-0">Text size: <output id="fontOut">100%</output></label><button
+            type="button" id="fontReset" class="btn btn-sm btn-outline-accent">Reset text size to 100%</button></div>
+        <div class="font-stepper"><button type="button" id="fontDec" class="btn btn-sm btn-outline-accent step-btn" aria-label="Decrease text size by 50 percent">&minus;</button><input type="range" class="form-range" id="fontRange" min="100" max="400" step="50" value="100"><button type="button" id="fontInc" class="btn btn-sm btn-outline-accent step-btn" aria-label="Increase text size by 50 percent">+</button></div>
+      </div>
+      <div class="form-check form-switch mb-3"><input class="form-check-input" type="checkbox" role="switch"
+          id="optContrast"><label class="form-check-label" for="optContrast">High contrast</label></div>
+      <div class="form-check form-switch mb-3"><input class="form-check-input" type="checkbox" role="switch"
+          id="optMotion"><label class="form-check-label" for="optMotion">Reduce motion</label></div>
+      <div class="form-check form-switch mb-3"><input class="form-check-input" type="checkbox" role="switch"
+          id="optSpacing"><label class="form-check-label" for="optSpacing">Increase text spacing (WCAG 1.4.12)</label>
+      </div>
+      <div class="form-check form-switch mb-4"><input class="form-check-input" type="checkbox" role="switch"
+          id="optReadable"><label class="form-check-label" for="optReadable">Readable font</label></div>
+      <button type="button" id="a11yReset" class="btn btn-outline-accent w-100">Reset to defaults</button>
+    </div>
+  </aside>
+
+  <div id="toastWrap" class="a11y-toast-wrap" role="status" aria-live="polite" aria-atomic="true">
+    <div id="successToast" class="a11y-toast" hidden>
+      <span class="a11y-toast-icon" aria-hidden="true"><i class="bi bi-check-circle-fill"></i></span>
+      <div class="a11y-toast-body">
+        <p class="a11y-toast-title mb-0" id="toastTitle"></p>
+        <p class="a11y-toast-msg mb-0" id="toastMsg"></p>
+      </div>
+      <button type="button" id="toastClose" class="a11y-toast-close" aria-label="Dismiss notification"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <a class="wa-float" href="https://wa.me/919344281859?text=Hi%20Santhosh%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener" aria-label="Chat on WhatsApp (opens in a new tab)"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+  <button id="toTop" type="button" class="to-top" aria-label="Back to top" hidden><i class="bi bi-arrow-up"
+      aria-hidden="true"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>
